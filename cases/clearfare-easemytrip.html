@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClearFare — EaseMyTrip Flight Checkout Redesign — Anshu Ankit</title>
+  <meta name="description" content="Independent pricing &amp; checkout teardown replacing late-checkout drip pricing with upfront all-in fare clarity and transparent protection math.">
+  <link rel="canonical" href="https://anshu-ankit-in.github.io/cases/clearfare-easemytrip.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Anshu Ankit">
+  <meta property="og:title" content="ClearFare — EaseMyTrip Flight Checkout Redesign — Anshu Ankit">
+  <meta property="og:description" content="Independent pricing &amp; checkout teardown replacing late-checkout drip pricing with upfront all-in fare clarity and transparent protection math.">
+  <meta property="og:url" content="https://anshu-ankit-in.github.io/cases/clearfare-easemytrip.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ClearFare — EaseMyTrip Flight Checkout Redesign — Anshu Ankit">
+  <meta name="twitter:description" content="Independent pricing &amp; checkout teardown replacing late-checkout drip pricing with upfront all-in fare clarity and transparent protection math.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23132C36'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' fill='%23FAF8F5' font-family='Georgia,serif' font-size='28' font-weight='600'>AA</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css">
+  
+</head>
+<body>
+  <header class="site-header" id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="container header-inner">
+    <a class="brand-link" href="/">
+      <span class="brand-mark" aria-hidden="true">AA</span>
+      <span>Anshu Ankit</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="/#professional">Professional</a>
+      <a href="/#projects">Projects</a>
+      <a class="nav-desktop-only" href="/#background">Career</a>
+      <a class="nav-cta" href="mailto:anshuankit22@gmail.com"><svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>Email</span></a>
+    </nav>
+  </div>
+</header>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+  <main id="main-content" class="container container--case case-main">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/#projects">← Back to Independent Projects</a>
+    </nav>
+
+    <header class="case-header">
+      <div class="section-kicker-row">
+        <p class="card-tag"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg><span>Product &amp; Prototyping</span></p>
+        <span class="scope-badge scope-badge--independent">Independent Project</span>
+      </div>
+      <h1 class="case-title">ClearFare — EaseMyTrip Flight Checkout Redesign</h1>
+      <p class="case-subtitle">Independent pricing &amp; checkout teardown replacing late-checkout drip pricing with upfront all-in fare clarity and transparent protection math.</p>
+      
+      <div class="resource-bar"><a class="btn btn--primary" href="https://clearfare-indigo-checkout.lovable.app" target="_blank" rel="noopener noreferrer"><span>Live Prototype</span><svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></div>
+    </header>
+
+    
+
+    <section id="sec-tldr" aria-label="Executive TL;DR" data-reveal>
+      <div class="tldr-grid">
+        <div class="tldr-cell">
+          <p class="tldr-label"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg><span>1. Problem</span></p>
+          <p class="tldr-value">Late-checkout drip pricing (INR 9,200 headline jumping to INR 9,549 at payment) breaks buyer trust and triggers abandonment on EaseMyTrip flight bookings.</p>
+        </div>
+        <div class="tldr-cell">
+          <p class="tldr-label"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg><span>2. Ownership</span></p>
+          <p class="tldr-value">Independent pricing &amp; checkout teardown: 30-user study, 5 interviews, IndiGo 6E 2518 &amp; Google Flights teardown, full PRD, 5 usability tests, Lovable prototype, and HTML fare explainer.</p>
+        </div>
+        <div class="tldr-cell">
+          <p class="tldr-label"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10M12 3v18M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg><span>3. Key Tradeoff</span></p>
+          <p class="tldr-value">Show the full INR 9,549 price upfront and explain INR 10,745 Free Cancellation plainly instead of hiding payment fees, pre-checking add-ons, or burning extra discount coupons.</p>
+        </div>
+        <div class="tldr-cell tldr-cell--outcome">
+          <p class="tldr-label"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>4. Outcome / Sizing</span></p>
+          <p class="tldr-value">Modeled ~INR 1.1 Crore annual upside floor across ~65,000 monthly searchers under a 15% insurance commission cap, with live interactive prototype delivered.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="memo-section" id="sec-context" data-reveal>
+      <h2 class="memo-heading"><span class="memo-num">01</span><span>Context &amp; Problem</span></h2>
+      <p>Flight booking checkout in India suffers from a trust break at the final payment screen. Travellers search using a headline base fare, click through seat and baggage steps, and only see convenience fees or payment surcharges right before entering card details. In this independent pricing and checkout teardown, I examined EaseMyTrip to test how transparent checkout design could lift conversion from 8% to 12% without relying on extra discounts, artificial urgency banners, or hidden fees.</p><p>To anchor the problem in live market behaviour rather than assumptions, I ran a 30-user study alongside 5 structured user interviews comparing INR 9,200 drip pricing against INR 9,549 all-in upfront pricing. I also tore down IndiGo flight 6E 2518 (BLR to HDO), where a late INR 350 payment fee appeared at checkout, alongside Google Flights, where EaseMyTrip did not surface under additional booking options.</p>
+      <ul><li>Hard commercial constraint: zero additional coupon burn, zero fake countdown urgency, and zero hidden fee defaults.</li><li>Core friction identified: late fare jumps from INR 9,200 to INR 9,549 triggered price re-checking on airline direct sites, causing abandonment even when the final total was competitive.</li><li>Commercial guardrail: any conversion lift had to preserve ancillary economics, modeled conservatively with a 15% insurance commission cap.</li></ul>
+    </section>
+
+    <section class="memo-section" id="sec-decisions" data-reveal>
+      <h2 class="memo-heading"><span class="memo-num">02</span><span>Key Decisions &amp; What I Rejected</span></h2>
+      <p>Redesigning an online travel checkout is an economics problem as much as a UI problem. Showing the full price early risks losing price-sensitive clicks unless the checkout flow turns transparency into a clear reason to finish booking.</p>
+      <div class="decision-grid">
+        <div class="decision-card decision-card--chosen">
+          <h3><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span>Chosen Path</span></h3>
+          <ul class="decision-list"><li>Upfront all-in fare framing (INR 9,549 shown clearly with line-item breakdown) paired with a side-by-side comparison against the existing flow so travellers see why the final number will not jump at payment.</li><li>Transparent protection comparison highlighting the INR 10,745 Free Cancellation option in plain rupee terms rather than burying refund rules inside policy text.</li><li>A six-step interactive Lovable prototype and standalone HTML fare explainer so stakeholders and test users could click through real totals instead of reviewing static slides.</li></ul>
+        </div>
+        <div class="decision-card decision-card--rejected">
+          <h3><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg><span>Rejected Alternatives</span></h3>
+          <ul class="decision-list"><li>Blanket promotional discounts or cashback coupons: rejected because they erode take rate immediately and violate the no-extra-discount constraint.</li><li>Pre-checked travel insurance or opaque add-on bundles: rejected because forced opt-ins damage repeat trust and fail the no-hidden-fee guardrail.</li><li>Countdown timers and low-seat scarcity badges: rejected because interviewees recognized them as manufactured pressure rather than real inventory signals.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="memo-section" id="sec-built" data-reveal>
+      <h2 class="memo-heading"><span class="memo-num">03</span><span>What I Built / Executed</span></h2>
+      <p>I wrote the full Product Requirements Document (PRD), mapped the six-step checkout state flow, and built an interactive web prototype in Lovable (ClearFare) paired with a dedicated HTML Fare Explainer. The prototype lets a user toggle between today&#x27;s drip-pricing experience and the ClearFare all-in flow on the same route, inspect exact fee components early, and compare standard all-in fares (INR 9,549) against Free Cancellation protection (INR 10,745) without leaving the booking screen.</p>
+      <div class="case-schematic-frame case-schematic-frame--widget"><div class="cf-widget cf-widget--case" data-cf-widget data-state="after">
+  <div class="cf-toolbar">
+    <span class="cf-route">BLR → HDO · 6E 2518 Comparison</span>
+    <div class="cf-toggle-group" role="group" aria-label="Toggle checkout flow comparison">
+      <button type="button" class="cf-toggle-btn" data-target="before" aria-pressed="false">Today's Drip Flow</button>
+      <button type="button" class="cf-toggle-btn" data-target="after" aria-pressed="true">ClearFare All-In</button>
+    </div>
+  </div>
+
+  <div class="cf-panel cf-panel--before" data-cf-panel="before" hidden>
+    <div class="cf-price-col">
+      <span class="cf-price-label">Headline → Payment</span>
+      <span class="cf-price-main">INR 9,200 → 9,549</span>
+      <span class="cf-delta cf-delta--bad">+INR 349 late fee jump</span>
+    </div>
+    <ul class="cf-notes-col">
+      <li><strong>Trust break:</strong> Late payment jump triggers airline-direct re-checks (6E 2518 adds INR 350 fee).</li>
+      <li><strong>Impact:</strong> Checkout drop-off even when final fare is competitive.</li>
+    </ul>
+  </div>
+
+  <div class="cf-panel cf-panel--after" data-cf-panel="after">
+    <div class="cf-price-col">
+      <span class="cf-price-label">Upfront All-In Fare</span>
+      <span class="cf-price-main cf-price-main--after">INR 9,549</span>
+      <span class="cf-delta cf-delta--good">Zero payment jump</span>
+    </div>
+    <ul class="cf-notes-col">
+      <li><strong>Clear protection:</strong> Transparent <strong>INR 10,745</strong> Free Cancellation comparison, zero coupon burn.</li>
+      <li><strong>Sizing:</strong> Modeled ~INR 1.1 Cr annual upside across ~65,000 monthly searchers.</li>
+    </ul>
+  </div>
+</div></div>
+      
+      <div class="table-scroll"><table class="data-table"><thead><tr><th>Checkout Variant</th><th>Upfront Price Shown</th><th>Final Payment Total</th><th>Buyer Experience</th></tr></thead><tbody><tr><td><strong>Today's Drip Flow</strong></td><td>INR 9,200 headline</td><td>INR 9,549 (+INR 349 late jump)</td><td>Late fee surprise triggers airline-direct price checks (IndiGo 6E 2518 also adds INR 350 payment fee).</td></tr><tr><td><strong>ClearFare All-In</strong></td><td>INR 9,549 all-in</td><td>INR 9,549 (zero jump)</td><td>Full breakdown visible early; removes final-screen friction without extra discounts.</td></tr><tr><td><strong>ClearFare + Protection</strong></td><td>INR 10,745 all-in</td><td>INR 10,745 (zero jump)</td><td>Plain-rupee Free Cancellation comparison with clear refund math and opt-in consent.</td></tr></tbody></table></div>
+    </section>
+
+    <section class="memo-section" id="sec-eval" data-reveal>
+      <h2 class="memo-heading"><span class="memo-num">04</span><span>Evaluation, Failure Modes &amp; Iterations</span></h2>
+      <p>I ran 5 moderated prototype usability tests walking participants through the INR 9,200-to-INR 9,549 friction scenario and iterating the layout across each round.</p>
+      <ul><li>Early layout clutter: initial versions packed fare rules, insurance terms, and fee splits onto one dense card; users skimmed past the cancellation value until I split the breakdown into progressive expandable lines.</li><li>Protection skepticism: users questioned whether Free Cancellation covered airline penalties or only platform fees; I added explicit rupee refund math next to the INR 10,745 tier.</li><li>Sizing conservatism: initial upside assumptions over-counted total search traffic; I tightened the funnel sizing to roughly 65,000 monthly searchers and capped insurance commission at 15%.</li></ul>
+    </section>
+
+    <section class="memo-section" id="sec-outcome" data-reveal>
+      <h2 class="memo-heading"><span class="memo-num">05</span><span>Outcome &amp; What I Would Do Differently</span></h2>
+      <p>Under the revised funnel sizing across roughly 65,000 monthly searchers and a 15% insurance commission cap, the redesigned checkout models an annual upside floor of roughly INR 1.1 Crore without increasing discount spend. The live prototype, PRD, supporting research pack, and interactive fare explainer were delivered as a complete decision package.</p>
+      <ul><li>What I would do differently: run a live split-test on mobile web first, where late-stage fee shocks trigger faster tab-switching than on desktop.</li><li>Pair checkout transparency with metasearch feed parity (including Google Flights booking-option visibility) so upfront all-in pricing does not lose top-of-funnel click share before users reach the checkout page.</li></ul>
+    </section>
+
+    <aside class="author-strip" aria-label="Author bio and contact" data-reveal>
+      <p><strong>Anshu Ankit — Senior Manager, Corporate Strategy at Gmmco Ltd. (CKA Birla Group). MBA, IIM Kozhikode · B.Tech, NIT Calicut.</strong></p>
+      <div class="utility-strip">
+        <span class="email-group">
+          <a class="utility-link" href="mailto:anshuankit22@gmail.com"><svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>anshuankit22@gmail.com</span></a>
+          <button type="button" class="copy-pill" data-copy-email="anshuankit22@gmail.com" aria-label="Copy email address"><svg class="icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span data-btn-label>Copy</span></button>
+        </span>
+        <span class="utility-divider" aria-hidden="true">·</span>
+        <a class="utility-link" href="https://in.linkedin.com/in/anshu-ankit" target="_blank" rel="noopener noreferrer"><svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><span>LinkedIn</span></a>
+        <span class="utility-divider" aria-hidden="true">·</span>
+        <a class="utility-link" href="https://github.com/anshu-ankit-in" target="_blank" rel="noopener noreferrer"><svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span>GitHub</span></a>
+      </div>
+    </aside>
+
+    <nav class="case-nav-footer" aria-label="Case study navigation">
+      <a href="/#projects">← All Independent Projects</a>
+      <a href="/cases/job-search-copilot.html">Next: Multi-Model Opportunity Triage &amp; Grounded Prep System →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Anshu Ankit</strong> · Bengaluru, India
+    </div>
+    <div class="footer-links">
+      <a class="utility-link" href="/work-samples.html"><svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg><span>1-Page Brief</span></a>
+      <a class="utility-link" href="#top"><svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg><span>Back to top</span></a>
+    </div>
+  </div>
+</footer>
+<div id="sr-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

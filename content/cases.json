@@ -1,0 +1,243 @@
+{
+  "clearfare-easemytrip": {
+    "screenshot_caption": "ClearFare interactive checkout comparison prototype showing upfront all-in fare clarity.",
+    "tldr": {
+      "problem": "Late-checkout drip pricing (INR 9,200 headline jumping to INR 9,549 at payment) breaks buyer trust and triggers abandonment on EaseMyTrip flight bookings.",
+      "ownership": "Independent pricing & checkout teardown: 30-user study, 5 interviews, IndiGo 6E 2518 & Google Flights teardown, full PRD, 5 usability tests, Lovable prototype, and HTML fare explainer.",
+      "tradeoff": "Show the full INR 9,549 price upfront and explain INR 10,745 Free Cancellation plainly instead of hiding payment fees, pre-checking add-ons, or burning extra discount coupons.",
+      "outcome": "Modeled ~INR 1.1 Crore annual upside floor across ~65,000 monthly searchers under a 15% insurance commission cap, with live interactive prototype delivered."
+    },
+    "context": {
+      "paragraphs": [
+        "Flight booking checkout in India suffers from a trust break at the final payment screen. Travellers search using a headline base fare, click through seat and baggage steps, and only see convenience fees or payment surcharges right before entering card details. In this independent pricing and checkout teardown, I examined EaseMyTrip to test how transparent checkout design could lift conversion from 8% to 12% without relying on extra discounts, artificial urgency banners, or hidden fees.",
+        "To anchor the problem in live market behaviour rather than assumptions, I ran a 30-user study alongside 5 structured user interviews comparing INR 9,200 drip pricing against INR 9,549 all-in upfront pricing. I also tore down IndiGo flight 6E 2518 (BLR to HDO), where a late INR 350 payment fee appeared at checkout, alongside Google Flights, where EaseMyTrip did not surface under additional booking options."
+      ],
+      "bullets": [
+        "Hard commercial constraint: zero additional coupon burn, zero fake countdown urgency, and zero hidden fee defaults.",
+        "Core friction identified: late fare jumps from INR 9,200 to INR 9,549 triggered price re-checking on airline direct sites, causing abandonment even when the final total was competitive.",
+        "Commercial guardrail: any conversion lift had to preserve ancillary economics, modeled conservatively with a 15% insurance commission cap."
+      ]
+    },
+    "decisions": {
+      "intro": [
+        "Redesigning an online travel checkout is an economics problem as much as a UI problem. Showing the full price early risks losing price-sensitive clicks unless the checkout flow turns transparency into a clear reason to finish booking."
+      ],
+      "chosen": [
+        "Upfront all-in fare framing (INR 9,549 shown clearly with line-item breakdown) paired with a side-by-side comparison against the existing flow so travellers see why the final number will not jump at payment.",
+        "Transparent protection comparison highlighting the INR 10,745 Free Cancellation option in plain rupee terms rather than burying refund rules inside policy text.",
+        "A six-step interactive Lovable prototype and standalone HTML fare explainer so stakeholders and test users could click through real totals instead of reviewing static slides."
+      ],
+      "rejected": [
+        "Blanket promotional discounts or cashback coupons: rejected because they erode take rate immediately and violate the no-extra-discount constraint.",
+        "Pre-checked travel insurance or opaque add-on bundles: rejected because forced opt-ins damage repeat trust and fail the no-hidden-fee guardrail.",
+        "Countdown timers and low-seat scarcity badges: rejected because interviewees recognized them as manufactured pressure rather than real inventory signals."
+      ]
+    },
+    "execution": {
+      "paragraphs": [
+        "I wrote the full Product Requirements Document (PRD), mapped the six-step checkout state flow, and built an interactive web prototype in Lovable (ClearFare) paired with a dedicated HTML Fare Explainer. The prototype lets a user toggle between today's drip-pricing experience and the ClearFare all-in flow on the same route, inspect exact fee components early, and compare standard all-in fares (INR 9,549) against Free Cancellation protection (INR 10,745) without leaving the booking screen."
+      ],
+      "visual_html": "<div class=\"table-scroll\"><table class=\"data-table\"><thead><tr><th>Checkout Variant</th><th>Upfront Price Shown</th><th>Final Payment Total</th><th>Buyer Experience</th></tr></thead><tbody><tr><td><strong>Today's Drip Flow</strong></td><td>INR 9,200 headline</td><td>INR 9,549 (+INR 349 late jump)</td><td>Late fee surprise triggers airline-direct price checks (IndiGo 6E 2518 also adds INR 350 payment fee).</td></tr><tr><td><strong>ClearFare All-In</strong></td><td>INR 9,549 all-in</td><td>INR 9,549 (zero jump)</td><td>Full breakdown visible early; removes final-screen friction without extra discounts.</td></tr><tr><td><strong>ClearFare + Protection</strong></td><td>INR 10,745 all-in</td><td>INR 10,745 (zero jump)</td><td>Plain-rupee Free Cancellation comparison with clear refund math and opt-in consent.</td></tr></tbody></table></div>"
+    },
+    "evaluation": {
+      "paragraphs": [
+        "I ran 5 moderated prototype usability tests walking participants through the INR 9,200-to-INR 9,549 friction scenario and iterating the layout across each round."
+      ],
+      "bullets": [
+        "Early layout clutter: initial versions packed fare rules, insurance terms, and fee splits onto one dense card; users skimmed past the cancellation value until I split the breakdown into progressive expandable lines.",
+        "Protection skepticism: users questioned whether Free Cancellation covered airline penalties or only platform fees; I added explicit rupee refund math next to the INR 10,745 tier.",
+        "Sizing conservatism: initial upside assumptions over-counted total search traffic; I tightened the funnel sizing to roughly 65,000 monthly searchers and capped insurance commission at 15%."
+      ]
+    },
+    "outcome": {
+      "paragraphs": [
+        "Under the revised funnel sizing across roughly 65,000 monthly searchers and a 15% insurance commission cap, the redesigned checkout models an annual upside floor of roughly INR 1.1 Crore without increasing discount spend. The live prototype, PRD, supporting research pack, and interactive fare explainer were delivered as a complete decision package."
+      ],
+      "bullets": [
+        "What I would do differently: run a live split-test on mobile web first, where late-stage fee shocks trigger faster tab-switching than on desktop.",
+        "Pair checkout transparency with metasearch feed parity (including Google Flights booking-option visibility) so upfront all-in pricing does not lose top-of-funnel click share before users reach the checkout page."
+      ]
+    }
+  },
+  "job-search-copilot": {
+    "screenshot_caption": "Multi-model routing and grounded career-vault architecture deployed on Google Cloud Run.",
+    "tldr": {
+      "problem": "Senior job discovery across ATS boards, VC portals, and email alerts generates heavy agency spam and mismatched titles while risking fabricated claims during prep.",
+      "ownership": "Sole builder and operator: Python backend, Telegram bot UI, Cloud Run deployment, 4-model LLM router, IMAP Gmail sync, and 152-check regression suite.",
+      "tradeoff": "Use deterministic Python filters, a strict zero-hallucination career vault, and human-in-the-loop triage instead of automated mass applying or single-model prompts.",
+      "outcome": "Live on Google Cloud Run at ~USD 0.50/day sustained API cost with 152/152 automated regression checks passing (verified 2026-12-25)."
+    },
+    "context": {
+      "paragraphs": [
+        "Senior job searches in India fail less from a lack of job postings and more from noise. Aggregators mix genuine corporate strategy or product openings with staffing-agency reposts, mismatched seniority bands, and expired listings. Manually reading hundreds of descriptions and checking whether each role matches real experience burns hours every week.",
+        "I built an end-to-end Python and Telegram copilot deployed on Google Cloud Run to handle discovery, fit triage, and grounded preparation—explicitly not mass auto-applying. Every application decision stays human-approved, while the system handles ingestion, negative-list filtering, Gmail reply tracking, and fact-checked prep notes."
+      ],
+      "bullets": [
+        "Primary constraint: zero hallucinations. Any tailored talking point or prep output had to stay tethered strictly to a verified career vault rather than inventing metrics.",
+        "Cost constraint: keep sustained multi-model API spending around USD 0.50 per day while processing VC boards, ATS feeds, and Gmail alerts continuously.",
+        "Reliability constraint: survive third-party board markup changes, provider rate limits, and billing cutoffs without silent missed roles."
+      ]
+    },
+    "decisions": {
+      "intro": [
+        "The core design choice was treating LLMs as bounded evaluators inside a deterministic Python pipeline rather than open-ended autonomous agents."
+      ],
+      "chosen": [
+        "Four-model LLM routing across Claude Sonnet, Claude Haiku, Gemini, and Groq—matching cheap fast models to initial triage and reserving higher-reasoning models for deep fit evaluation.",
+        "Batch-only prompt caching paired with provider billing cooldowns so transient quota or billing failures degrade cleanly to fallback models instead of halting ingestion.",
+        "A strict zero-hallucination career vault and deterministic pre-evaluation negative lists (118 excluded title keywords and 19 agency keywords) that kill irrelevant roles before spending tokens.",
+        "IMAP Gmail reply threading synced directly into Telegram alerts so recruiter follow-ups stay attached to the right role context."
+      ],
+      "rejected": [
+        "Automated one-click mass applying: rejected because spraying generic applications degrades candidate signal, violates platform norms, and undermines targeted executive positioning.",
+        "Single-provider LLM dependency: rejected because one API outage or billing cap breaks daily radar runs and forces expensive models onto low-value filtering.",
+        "Unconstrained resume rewriting from raw prompts: rejected because free-form generation routinely blends metrics across projects or invents domain experience."
+      ]
+    },
+    "execution": {
+      "paragraphs": [
+        "The system runs containerized on Google Cloud Run with a Telegram bot control plane. Discovery modules pull openings across ATS boards (including SmartRecruiters and Ashby), VC portfolio boards, and Gmail job alerts. Before any LLM call fires, deterministic guards strip agency reposts and out-of-band titles. Surviving listings pass through the routed evaluation stack against the verified career vault and land in Telegram as concise fit cards with reply-thread tracking."
+      ],
+      "visual_html": "<div class=\"flow-diagram flow-diagram--four\"><div class=\"flow-step\"><div class=\"flow-step-num\">Stage 01</div><p class=\"flow-step-title\">Source Ingestion</p><p class=\"flow-step-desc\">ATS boards (SmartRecruiters, Ashby), VC boards with __NEXT_DATA__ fallback, and IMAP Gmail alerts.</p></div><div class=\"flow-step\"><div class=\"flow-step-num\">Stage 02</div><p class=\"flow-step-title\">Deterministic Guards</p><p class=\"flow-step-desc\">118 title exclusions and 19 agency exclusions synced across triage, Gmail, and pre-eval paths.</p></div><div class=\"flow-step\"><div class=\"flow-step-num\">Stage 03</div><p class=\"flow-step-title\">4-Model LLM Router</p><p class=\"flow-step-desc\">Claude Sonnet/Haiku, Gemini, and Groq with batch-only prompt caching and billing cooldowns.</p></div><div class=\"flow-step\"><div class=\"flow-step-num\">Stage 04</div><p class=\"flow-step-title\">Grounded Output</p><p class=\"flow-step-desc\">Zero-hallucination career vault fit cards and threaded Gmail replies delivered to Telegram.</p></div></div>"
+    },
+    "evaluation": {
+      "paragraphs": [
+        "Production runs exposed real parsing and filtering edge cases that required hardening the ingestion layer and adding an automated test suite."
+      ],
+      "bullets": [
+        "Zero-job HTML boards: several VC and company career pages rendered job data inside client-side scripts rather than static HTML; I implemented a __NEXT_DATA__ JSON extraction fallback inside the VC board fetcher.",
+        "Filter drift across entry paths: negative-list exclusions initially diverged between live board scans and Gmail alert ingestion; I synced the 118 title exclusions and 19 agency exclusions across triage, Gmail, and pre-eval guards.",
+        "Regression discipline: built an automated verification suite in audit_full_system.py covering routing, negative lists, source hardening, and vault integrity—reaching 152 passing automated checks (verified 2026-12-25) before Cloud Run redeployments."
+      ]
+    },
+    "outcome": {
+      "paragraphs": [
+        "The copilot runs in daily production on Google Cloud Run at roughly USD 0.50 per day in sustained API spend, backed by 152 automated regression checks and an open GitHub repository documenting the full architecture. It compresses hours of noisy board scanning into focused, fact-checked triage decisions."
+      ],
+      "bullets": [
+        "What I would do differently: separate ingestion workers from the Telegram webhook service earlier so slow external ATS timeouts never delay interactive bot commands.",
+        "Add lightweight per-source precision logging from day one to retire low-yield boards automatically based on interview conversion rather than manual review."
+      ]
+    }
+  },
+  "pii-safe-feedback-triage": {
+    "screenshot_caption": "n8n workflow showing deterministic pre-LLM JavaScript regex PII redaction and executive brief dispatch.",
+    "tldr": {
+      "problem": "Weekly customer feedback rows in Google Sheets contain raw names and emails, creating privacy exposure if passed directly to external LLMs for summarization.",
+      "ownership": "End-to-end n8n workflow design, deterministic JavaScript regex scrubber, structured LLM triage prompts, Gmail digest automation, and 15-row manual evaluation.",
+      "tradeoff": "Run deterministic JavaScript regex redaction before any external API call and enforce per-row structured classification rather than bulk-prompting raw rows.",
+      "outcome": "Automates 30–50 feedback rows per run into a PII-scrubbed top-3 executive Gmail brief with verified failure-mode mitigations across 429 rate limits and parser breaks."
+    },
+    "context": {
+      "paragraphs": [
+        "Customer feedback collected in spreadsheets rarely reaches leadership in a usable form. Support notes, survey comments, and complaint rows pile up across 30 to 50 entries per cycle, mixing minor UI friction with urgent billing or service failures. Reading every row manually before a weekly review does not scale, yet pasting raw customer rows straight into an external LLM creates an immediate privacy exposure because rows frequently contain customer names and email addresses.",
+        "I designed and built an automated n8n workflow that reads 30 to 50 Google Sheets feedback rows per run, scrubs personally identifiable information deterministically before any external model sees the text, classifies every entry by theme, sentiment, and severity, and emails a top-3 executive brief with supporting quotes and concrete recommendations via Gmail."
+      ],
+      "bullets": [
+        "Privacy boundary: raw names and email addresses must never cross the network boundary to an external LLM API.",
+        "Output contract: leadership should receive a scannable top-3 issue digest with verbatim sanitized quotes—not a 50-row spreadsheet dump.",
+        "Quality gate: verify classification reliability against a hand-labeled evaluation set instead of trusting sample prompts."
+      ]
+    },
+    "decisions": {
+      "intro": [
+        "Most quick automation prototypes rely on prompting the LLM to ignore customer data and return clean JSON. In practice, both shortcuts break under real operational inputs."
+      ],
+      "chosen": [
+        "Deterministic JavaScript regex scrubbing inside an n8n Code node executed strictly upstream of external LLM nodes, replacing names and emails with redaction tokens before outbound payloads leave the workflow.",
+        "Structured classification schema separating theme, sentiment, and severity at the row level before a downstream aggregation node ranks the top 3 recurring issues for the weekly Gmail digest.",
+        "Explicit provider fallback routing and strict output validation so rate limits or malformed responses do not abort the weekly summary run."
+      ],
+      "rejected": [
+        "LLM-based PII redaction: rejected because sending raw customer records to an external model to ask it to redact them already leaks the data and behaves non-deterministically.",
+        "Single-prompt bulk summarization of all 50 rows at once: rejected because long undifferentiated inputs blur severity counts and encourage the model to hallucinate representative quotes.",
+        "Sending raw classification tables directly to executives: rejected because leaders need ranked priorities, frequency counts, and actionable next steps rather than row-by-row tags."
+      ]
+    },
+    "execution": {
+      "paragraphs": [
+        "The n8n pipeline runs in five clear stages: ingest 30 to 50 feedback rows from Google Sheets, execute deterministic JavaScript regex redaction on names and email strings, classify each sanitized row into structured theme, sentiment, and severity fields, aggregate counts and sanitized quotes to rank the top 3 executive themes, and dispatch a formatted weekly executive brief via Gmail."
+      ],
+      "visual_html": "<div class=\"flow-diagram flow-diagram--four\"><div class=\"flow-step\"><div class=\"flow-step-num\">Step 01</div><p class=\"flow-step-title\">Sheets Ingest</p><p class=\"flow-step-desc\">Reads 30–50 raw customer feedback rows per cycle from Google Sheets.</p></div><div class=\"flow-step\"><div class=\"flow-step-num\">Step 02</div><p class=\"flow-step-title\">Pre-LLM JS Scrub</p><p class=\"flow-step-desc\">Deterministic JavaScript regex strips names and emails locally before any API call.</p></div><div class=\"flow-step\"><div class=\"flow-step-num\">Step 03</div><p class=\"flow-step-title\">Structured Triage</p><p class=\"flow-step-desc\">Classifies theme, sentiment, and severity with parser validation and 429 fallbacks.</p></div><div class=\"flow-step\"><div class=\"flow-step-num\">Step 04</div><p class=\"flow-step-title\">Executive Brief</p><p class=\"flow-step-desc\">Aggregates themes and emails top-3 priorities, quotes, and actions via Gmail.</p></div></div>"
+    },
+    "evaluation": {
+      "paragraphs": [
+        "To verify output quality beyond visual spot checks, I ran a 15-row hand-labeled evaluation comparing human ground-truth labels for theme, sentiment, and severity against pipeline outputs, paired with structured failure-mode troubleshooting."
+      ],
+      "bullets": [
+        "429 rate-limit failures: firing back-to-back row classification requests hit provider throughput limits mid-batch; I paced batch execution and wired provider fallback paths so transient 429 responses recovered cleanly.",
+        "Structured Output Parser breaks: models occasionally wrapped JSON objects in markdown fences or drifted from strict enum labels, breaking downstream aggregation; I hardened the parser schema and added defensive post-processing.",
+        "Ambiguous multi-issue rows: the 15-row manual audit showed that compound complaints (for example, combining a billing error with slow support) forced arbitrary single-theme picks, exposing where taxonomy definitions needed explicit tie-break rules."
+      ]
+    },
+    "outcome": {
+      "paragraphs": [
+        "The finished workflow turns 30 to 50 raw customer feedback rows into a repeatable, PII-scrubbed executive brief delivered automatically via Gmail, with documented failure modes and a 15-row evaluation baseline."
+      ],
+      "bullets": [
+        "What I would do differently: add phone-number and account-ID regex patterns alongside name and email scrubbing, plus a dead-letter sheet tab to log any row that fails schema validation twice.",
+        "Support secondary tags on compound feedback rows so multi-symptom complaints do not distort top-3 issue rankings during weekly executive reviews."
+      ]
+    }
+  },
+  "shiprocket-margin-bridge": {
+    "screenshot_caption": "Shiprocket Q2 FY27 to Q2 FY29 revenue-to-Adjusted EBITDA margin bridge summary.",
+    "tldr": {
+      "problem": "Evaluate whether Shiprocket should force a 15.0% Adjusted EBITDA margin by Q2 FY29 or preserve investment in faster-growing Emerging merchant segments.",
+      "ownership": "Sole analyst and author: public-filing audit, Q2 FY27–FY29 Excel margin bridge model, Non-GAAP boundary reconciliation, and 2-page CEO Office memo.",
+      "tradeoff": "Accept a transparent 3.81 pp gap to 15.0% in order to protect 40.0% Emerging segment growth rather than cutting growth engines for a near-term headline margin.",
+      "outcome": "Reconciled bridge lands at 11.2% Adjusted EBITDA (INR 1,209 Mn), with three documented operator overrides covering consulting exits and the Social Security Code levy."
+    },
+    "context": {
+      "paragraphs": [
+        "Late-stage Indian e-commerce logistics platforms face a classic pre-IPO operating tension: public investors reward clear Adjusted EBITDA expansion, while aggressive margin harvesting can starve faster-growing merchant software and cross-border segments. Using strictly public filings and financial disclosures, I authored a 2-page CEO Office decision memo analyzing Shiprocket's unit economics, operating cost levers, and path from Q2 FY27 to Q2 FY29.",
+        "The central executive question was whether management should force a 15.0% Adjusted EBITDA target over the two-year horizon or prioritize disciplined growth across its Core shipping business and Emerging merchant offerings while protecting reinvestment capacity."
+      ],
+      "bullets": [
+        "Hard format constraint: fit the entire executive recommendation, segment assumptions, margin bridge, and risk overrides onto a tight 2-page CEO Office memo.",
+        "Analytical grounding: every baseline revenue, segment mix, and Non-GAAP boundary had to tie back to primary public filings without inventing internal shipment rates.",
+        "Core modeling objective: reconcile segment growth (20.0% two-year CAGR in Core and 40.0% two-year CAGR in Emerging) cleanly from revenue down to contribution margin and Adjusted EBITDA."
+      ]
+    },
+    "decisions": {
+      "intro": [
+        "A margin bridge is only useful to a CEO if it separates durable structural gains from one-time accounting cuts that hurt future revenue."
+      ],
+      "chosen": [
+        "Recommend disciplined growth targeting an 11.2% Adjusted EBITDA (INR 1,209 Mn) over Q2 FY27 to Q2 FY29 rather than forcing an artificial 15.0% margin—leaving a transparent 3.81 pp gap explained by deliberate growth reinvestment.",
+        "Model explicit Non-GAAP boundaries and operating cost levers separately, including planned consulting exits and the statutory Social Security Code levy, so recurring cost relief is never confused with compliance headwinds.",
+        "Document three explicit operator overrides on generic AI-generated strategy suggestions where automated recommendations ignored segment economics or statutory realities."
+      ],
+      "rejected": [
+        "Forcing the 15.0% Adjusted EBITDA target through abrupt cuts to Emerging segment investment: rejected because choking a 40.0% CAGR growth engine to close a 3.81 pp near-term gap weakens long-term enterprise value.",
+        "Treating blended company margins as uniform across Core and Emerging segments: rejected because mix shift between shipping aggregation and newer merchant services changes contribution economics meaningfully.",
+        "Accepting unverified top-down margin expansion percentages without reconciling arithmetic back to primary filings: rejected because ungrounded targets break down immediately in board review."
+      ]
+    },
+    "execution": {
+      "paragraphs": [
+        "I built a reconciled revenue-to-contribution-margin Excel bridge across Q2 FY27 to Q2 FY29, separated Core (20.0% two-year CAGR) and Emerging (40.0% two-year CAGR) trajectories, mapped fixed-cost absorption alongside specific cost items such as consulting exits and the Social Security Code levy, and distilled the full analysis into a crisp 2-page CEO Office executive memo."
+      ],
+      "visual_html": "<div class=\"table-scroll\"><table class=\"data-table\"><thead><tr><th>Bridge Dimension</th><th>Modeled Value / Scope</th><th>Executive Role in Memo</th></tr></thead><tbody><tr><td><strong>Core Segment Growth</strong></td><td>20.0% two-year CAGR</td><td>Anchors base shipping volume and contribution-margin stability across Q2 FY27–FY29.</td></tr><tr><td><strong>Emerging Segment Growth</strong></td><td>40.0% two-year CAGR</td><td>Drives top-line mix shift; protected from abrupt near-term margin cuts.</td></tr><tr><td><strong>Reconciled Q2 FY29 Outcome</strong></td><td>11.2% Adj. EBITDA (INR 1,209 Mn)</td><td>Disciplined growth base case reconciled strictly to primary public filings.</td></tr><tr><td><strong>Gap to Stretch Target</strong></td><td>3.81 pp vs. 15.0% target</td><td>Explicit capital-allocation tradeoff framed for CEO Office decision-making.</td></tr><tr><td><strong>Key Cost &amp; Statutory Items</strong></td><td>Consulting exits &amp; Social Security Code levy</td><td>Separates controllable operating relief from statutory compliance drag.</td></tr></tbody></table></div>"
+    },
+    "evaluation": {
+      "paragraphs": [
+        "Before locking the 2-page memo, I ran a line-by-line audit on arithmetic, Non-GAAP definitions, citation fidelity, and executive tone."
+      ],
+      "bullets": [
+        "Non-GAAP boundary drift: early model drafts risked mixing reported statutory costs with Adjusted EBITDA exclusions; I tightened the bridge schedule so every adjustment aligned with primary prospectus definitions.",
+        "Override discipline: auditing AI-assisted draft recommendations uncovered three structural flaws—including misreading consulting-exit timing and overlooking the Social Security Code levy—which I replaced with explicit operator overrides.",
+        "Layout compression: cutting a multi-tab Excel model down to two clean executive pages forced removing secondary commentary so the 11.2% (INR 1,209 Mn) bridge and 3.81 pp tradeoff stood out immediately."
+      ]
+    },
+    "outcome": {
+      "paragraphs": [
+        "The completed 2-page CEO Office memo (Anshu_Ankit_SR.pdf) reconciles Shiprocket's Q2 FY27 to Q2 FY29 margin bridge to 11.2% Adjusted EBITDA (INR 1,209 Mn), quantifies the 3.81 pp gap to 15.0%, and gives leadership an explicit capital-allocation framing rather than a wishful hockey-stick forecast."
+      ],
+      "bullets": [
+        "What I would do differently: add a concise downside sensitivity table showing how Adjusted EBITDA moves if Emerging CAGR slows from 40.0% to 25.0% while fixed costs remain sticky.",
+        "Include a one-line working-capital and cash-conversion check alongside Adjusted EBITDA so board readers see how much of the INR 1,209 Mn translates cleanly into operating cash flow."
+      ]
+    }
+  }
+}

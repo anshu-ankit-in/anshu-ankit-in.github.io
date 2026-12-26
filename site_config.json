@@ -1,0 +1,457 @@
+{
+  "site_url": "https://anshu-ankit-in.github.io",
+  "custom_domain": "",
+  "og_image": "og-image.png",
+  "avatar_candidates": [
+    "avatar.jpg",
+    "avatar.jpeg",
+    "avatar.png",
+    "avatar.webp"
+  ],
+  "analytics": {
+    "cloudflare_beacon_token": "",
+    "goatcounter_code": ""
+  },
+  "profile": {
+    "name": "Anshu Ankit",
+    "initials": "AA",
+    "location": "Bengaluru, India",
+    "email": "anshuankit22@gmail.com",
+    "linkedin": "https://in.linkedin.com/in/anshu-ankit",
+    "linkedin_short": "linkedin.com/in/anshu-ankit",
+    "github": "https://github.com/anshu-ankit-in",
+    "github_short": "github.com/anshu-ankit-in",
+    "eyebrow": "Bengaluru, India · Corporate Strategy & Applied AI",
+    "headline": "Strategy, operations, and applied AI execution.",
+    "subhead": "Inside the Chief Strategy Officer and CEO Office at Gmmco Ltd. (CKA Birla Group), leading multi-vertical planning and operational execution across 4 SBUs. I pair P&L rigor with hands-on product and AI prototyping—moving cleanly from tradeoffs to working software.",
+    "author_bio_line": "Anshu Ankit — Senior Manager, Corporate Strategy at Gmmco Ltd. (CKA Birla Group). MBA, IIM Kozhikode · B.Tech, NIT Calicut.",
+    "operating_domains": "Corporate Strategy · Operating Models · Revenue Operations · Product & Applied AI",
+    "operator_card": {
+      "status_label": "Gmmco Ltd. · CKA Birla Group",
+      "ledger": [
+        {
+          "label": "Role",
+          "value": "Senior Manager, Corporate Strategy"
+        },
+        {
+          "label": "Practice",
+          "value": "AOP · Process Digitization · Applied AI"
+        },
+        {
+          "label": "Education",
+          "value": "IIM Kozhikode MBA · NIT Calicut B.Tech"
+        }
+      ]
+    }
+  },
+  "ui_copy": {
+    "site_title_home": "Anshu Ankit — Strategy, Operations & Applied AI",
+    "site_title_samples": "Executive Brief — Anshu Ankit",
+    "site_desc_samples": "Printable 1-page clickable proof dossier of independent builds and corporate strategy execution by Anshu Ankit.",
+    "nav_professional": "Professional",
+    "nav_projects": "Projects",
+    "nav_career": "Career",
+    "nav_email": "Email",
+    "hero_primary_cta": "Explore Work",
+    "hero_secondary_cta": "Independent Projects",
+    "share_view_label": "Share view",
+    "professional_kicker": "01 · Professional Work",
+    "professional_badge": "Full-Time Role · May 2023 – Present",
+    "projects_kicker": "02 · Independent Projects",
+    "projects_badge": "Personal & Self-Directed · Zero Employer Data",
+    "projects_heading": "Personal Builds & Decision Memos",
+    "projects_subtitle": "Self-initiated product teardowns, production AI systems, and public-data financial memos—structured as 6-part decision memos.",
+    "stack_kicker": "Core Stack",
+    "stack_heading": "Tools & Operating Domains",
+    "background_kicker": "03 · Background & Credentials",
+    "approach_kicker": "04 · Operating Principles",
+    "testimonials_kicker": "Perspectives",
+    "testimonials_heading": "Colleague & Stakeholder Notes",
+    "testimonials_subtitle": "Direct notes from colleagues and collaborators across strategy, operations, and product work.",
+    "read_memo_label": "Read Decision Memo",
+    "shelf_kicker": "Archive",
+    "shelf_heading": "Additional Case Notes",
+    "shelf_subtitle": "Compact independent tear-downs kept subordinate to primary projects.",
+    "background_heading": "Career & Education",
+    "brief_link_label": "1-Page Brief",
+    "print_button_label": "Print / Save as 1-Page PDF",
+    "not_found_eyebrow": "404 · Page not found",
+    "not_found_title": "This page does not exist.",
+    "not_found_desc": "The link may have moved. Head back to the homepage or open the 1-page executive brief.",
+    "not_found_home_cta": "Go to Homepage",
+    "lenses": [
+      {
+        "id": "all",
+        "icon": "grid",
+        "label": "All",
+        "caption": "Showing full-time corporate execution alongside independent builds."
+      },
+      {
+        "id": "product",
+        "icon": "cpu",
+        "label": "Product & AI",
+        "caption": "Ordered for Product & AI: ClearFare, Multi-Model Triage System, PII-Safe Triage, and enterprise AI deployments first."
+      },
+      {
+        "id": "strategy",
+        "icon": "chart",
+        "label": "Strategy & Finance",
+        "caption": "Ordered for Strategy & Finance: Shiprocket Margin Bridge, INR 8,000 Cr AOP, and operating-model work first."
+      },
+      {
+        "id": "enterprise",
+        "icon": "building",
+        "label": "Enterprise",
+        "caption": "Focused on full-time corporate strategy and execution at Gmmco Ltd."
+      }
+    ]
+  },
+  "impact_strip": [
+    {
+      "icon": "chart",
+      "metric": "INR 8,000 Cr",
+      "label": "Bottom-up AOP across 4 SBUs",
+      "count": { "from": 0, "to": 8000, "prefix": "INR ", "suffix": " Cr", "comma": true }
+    },
+    {
+      "icon": "cpu",
+      "metric": "350+ Sales Engineers",
+      "label": "Project Polestar AI rollout",
+      "count": { "from": 50, "to": 350, "prefix": "", "suffix": "+ Sales Engineers", "comma": false }
+    },
+    {
+      "icon": "workflow",
+      "metric": "25 → 12 Days",
+      "label": "Onboarding cut (errors 12% → 2%)",
+      "count": { "from": 25, "to": 12, "prefix": "25 → ", "suffix": " Days", "comma": false }
+    },
+    {
+      "icon": "users",
+      "metric": "8-Person Unit",
+      "label": "Built DISR team + AI calling agent",
+      "count": { "from": 1, "to": 8, "prefix": "", "suffix": "-Person Unit", "comma": false }
+    }
+  ],
+  "core_stack": [
+    {
+      "group": "Strategy & Finance",
+      "icon": "chart",
+      "items": [
+        "Corporate Strategy",
+        "AOP & QBR Reporting",
+        "Financial Modeling",
+        "Advanced Excel"
+      ]
+    },
+    {
+      "group": "Operations & Systems",
+      "icon": "workflow",
+      "items": [
+        "CRM State Machines",
+        "SQL & Power BI",
+        "SAP",
+        "Process Digitization"
+      ]
+    },
+    {
+      "group": "AI & Prototyping",
+      "icon": "cpu",
+      "items": [
+        "Python & Cloud Run",
+        "LLM Routing",
+        "n8n Automation",
+        "Google Apps Script"
+      ]
+    }
+  ],
+  "flagships": [
+    {
+      "slug": "clearfare-easemytrip",
+      "icon": "plane",
+      "category": "Product & Prototyping",
+      "deliverable_tag": "PRD · Prototype",
+      "title": "ClearFare — EaseMyTrip Flight Checkout Redesign",
+      "summary": "Independent pricing & checkout teardown replacing late-checkout drip pricing with upfront all-in fare clarity and transparent protection math.",
+      "print_summary": "Independent pricing & checkout teardown replacing late drip pricing (INR 9,200 → 9,549) with upfront all-in fare clarity. 30-user study, 5 usability tests, live Lovable prototype, ~INR 1.1 Cr modeled annual upside.",
+      "lead_metric": "~INR 1.1 Cr modeled upside",
+      "metrics": [
+        "30-user study + 5 usability tests",
+        "Live Lovable prototype"
+      ],
+      "live_link": {
+        "label": "Live Prototype",
+        "url": "https://clearfare-indigo-checkout.lovable.app"
+      },
+      "loom_url": "",
+      "screenshot": "clearfare_checkout.png",
+      "local_artifacts": [
+        {
+          "label": "Capstone Deck (PDF)",
+          "file": "Anshu_Ankit_EaseMyTrip_Capstone.pdf"
+        },
+        {
+          "label": "Supporting Artifacts (PDF)",
+          "file": "Supporting_Artifacts_Anshu_Ankit.pdf"
+        },
+        {
+          "label": "Interactive Fare Explainer (HTML)",
+          "file": "Fare_Explainer_Anshu_Ankit.html",
+          "inline_preview": true
+        }
+      ],
+      "lens_order": {
+        "all": 1,
+        "product": 1,
+        "strategy": 2,
+        "enterprise": 2
+      }
+    },
+    {
+      "slug": "job-search-copilot",
+      "icon": "cpu",
+      "category": "AI Systems & Evals",
+      "deliverable_tag": "Cloud Run · Repo",
+      "title": "Multi-Model Opportunity Triage & Grounded Prep System",
+      "summary": "Production Python + Telegram workflow on Cloud Run routing across 4 LLMs with deterministic pre-filters and a zero-hallucination knowledge vault.",
+      "print_summary": "Production Python + Telegram workflow on Google Cloud Run routing across Claude, Gemini, and Groq with deterministic pre-filters, IMAP thread sync, grounded vault, and 152 regression checks (~USD 0.50/day).",
+      "verified_date": "2026-12-25",
+      "lead_metric": "152 automated checks",
+      "metrics": [
+        "~USD 0.50/day API cost",
+        "4-model LLM routing"
+      ],
+      "live_link": {
+        "label": "GitHub Repo",
+        "url": "https://github.com/anshu-ankit-in/job-automation-bot"
+      },
+      "secondary_link": {
+        "label": "Architecture Doc",
+        "url": "https://github.com/anshu-ankit-in/job-automation-bot/blob/main/docs/CASE_STUDY_PORTFOLIO.md"
+      },
+      "loom_url": "",
+      "screenshot": "copilot_architecture.png",
+      "local_artifacts": [],
+      "lens_order": {
+        "all": 2,
+        "product": 2,
+        "strategy": 3,
+        "enterprise": 3
+      }
+    },
+    {
+      "slug": "pii-safe-feedback-triage",
+      "icon": "shield",
+      "category": "n8n · LLM · Evals",
+      "deliverable_tag": "n8n · 15-Row Eval",
+      "title": "PII-Safe Customer Feedback Triage Pipeline",
+      "summary": "Automated n8n pipeline scrubbing names and emails deterministically before external LLM triage and weekly Gmail briefs.",
+      "print_summary": "Automated n8n pipeline reading 30–50 Google Sheets rows/run, scrubbing names and emails locally via JS regex before external LLM calls, dispatching weekly top-3 Gmail briefs, backed by a 15-row hand-labeled eval.",
+      "lead_metric": "Pre-LLM JS regex scrub",
+      "metrics": [
+        "30–50 rows/run",
+        "15-row hand-labeled eval"
+      ],
+      "live_link": null,
+      "loom_url": "",
+      "screenshot": "n8n_triage_workflow.png",
+      "local_artifacts": [],
+      "lens_order": {
+        "all": 3,
+        "product": 3,
+        "strategy": 4,
+        "enterprise": 4
+      }
+    },
+    {
+      "slug": "shiprocket-margin-bridge",
+      "icon": "chart",
+      "category": "Strategy & Finance",
+      "deliverable_tag": "2-Page Memo",
+      "title": "Shiprocket CEO Office Memo & Margin Bridge",
+      "summary": "Public-data 2-page CEO Office memo reconciling Q2 FY27–FY29 to 11.2% Adj. EBITDA (INR 1,209 Mn) vs. a 3.81 pp gap to 15.0%.",
+      "print_summary": "Public-data 2-page CEO Office memo reconciling Q2 FY27–FY29 (20% Core / 40% Emerging CAGR) to 11.2% Adj. EBITDA (INR 1,209 Mn) vs. 15.0% target (3.81 pp gap), adjusting for consulting exits and Social Security Code levy.",
+      "lead_metric": "11.2% Adj. EBITDA (INR 1,209 Mn)",
+      "metrics": [
+        "3.81 pp gap to 15.0% target",
+        "2-Page CEO Memo"
+      ],
+      "live_link": null,
+      "loom_url": "",
+      "screenshot": "",
+      "local_artifacts": [
+        {
+          "label": "CEO Office Memo (PDF)",
+          "file": "Anshu_Ankit_SR.pdf"
+        }
+      ],
+      "lens_order": {
+        "all": 4,
+        "product": 4,
+        "strategy": 1,
+        "enterprise": 1
+      }
+    }
+  ],
+  "enterprise": {
+    "company": "Gmmco Ltd. (CKA Birla Group)",
+    "role": "Senior Manager, Corporate Strategy · May 2023 – Present",
+    "context": "Regional Caterpillar channel partner across 4 SBUs · Direct reporting to Chief Strategy Officer while supporting the CEO.",
+    "nda_note": "Confidentiality note: High-level operating structure and approved outcomes only. Zero proprietary files, internal screenshots, vendor names, or client names.",
+    "anchor": {
+      "id": "aop-board",
+      "icon": "chart",
+      "tag": "Executive Planning & Governance",
+      "title": "Annual Operating Plan & Executive Board Reporting",
+      "description": "Orchestrated bottom-up data consolidation across 4 business verticals for the INR 8,000 Crore Annual Operating Plan, and separately built executive dashboard reports and Quarterly Business Review (QBR) Board decks.",
+      "print_line": "Bottom-up consolidation across 4 verticals for INR 8,000 Cr AOP; separately built executive dashboards and QBR Board decks.",
+      "metrics": [
+        "4 business verticals",
+        "CSO & CEO QBR decks"
+      ]
+    },
+    "initiatives": [
+      {
+        "id": "polestar",
+        "icon": "cpu",
+        "tag": "Enterprise AI Rollout",
+        "title": "Project Polestar",
+        "description": "Scaled a unified AI sales platform from a 50-user proof of concept to full production deployment across more than 350 Sales Engineers.",
+        "print_line": "Scaled unified AI sales platform from 50-user PoC to full production across 350+ Sales Engineers.",
+        "metrics": [
+          "50-user PoC → Full production",
+          "Multi-SBU deployment"
+        ],
+        "lens_order": { "all": 1, "product": 1, "strategy": 3, "enterprise": 1 }
+      },
+      {
+        "id": "frictionless",
+        "icon": "workflow",
+        "tag": "Process & CRM State Machine",
+        "title": "Project Frictionless",
+        "description": "PMO lead standardizing 9 operational streams and digitizing 157 process steps via CRM state-machine logic, automating 57 cross-functional tasks.",
+        "print_line": "PMO lead across 9 streams; digitized 157 steps (57 tasks automated), cutting onboarding 25 → 12 days and errors 12% → 2%.",
+        "metrics": [
+          "9 operational streams",
+          "157 steps · 57 automated"
+        ],
+        "lens_order": { "all": 2, "product": 4, "strategy": 1, "enterprise": 2 }
+      },
+      {
+        "id": "disr",
+        "icon": "users",
+        "tag": "RevOps & AI Qualification",
+        "title": "Digital Inside Sales (DISR) & AI Calling Agent",
+        "description": "Built and led an 8-person pre-sales/DISR unit across 4 SBUs and deployed an autonomous AI calling agent for digital lead qualification.",
+        "print_line": "Built and led an 8-person DISR unit across 4 SBUs and deployed an autonomous AI calling agent for lead qualification.",
+        "metrics": [
+          "4 SBUs coverage",
+          "AI calling agent deployed"
+        ],
+        "lens_order": { "all": 3, "product": 3, "strategy": 2, "enterprise": 3 }
+      },
+      {
+        "id": "cat-central",
+        "icon": "mobile",
+        "tag": "Digital Commerce UAT",
+        "title": "CAT Central Mobile Commerce",
+        "description": "Directed pre-launch validation and User Acceptance Testing (UAT) across 3 key accounts to verify order workflows ahead of commercial rollout.",
+        "print_line": "Directed pre-launch validation and UAT across 3 key accounts to verify order workflows ahead of commercial rollout.",
+        "metrics": [
+          "Pre-launch validation",
+          "3 key customer accounts"
+        ],
+        "lens_order": { "all": 4, "product": 2, "strategy": 4, "enterprise": 4 }
+      }
+    ]
+  },
+  "secondary_shelf": {
+    "min_visible_items": 2,
+    "force_show": false,
+    "items": [
+      {
+        "title": "Tracxn",
+        "focus": "GTM & Sales Funnel Diagnostics",
+        "file": "Tracxn_GTM_Case.pdf"
+      },
+      {
+        "title": "Zepto",
+        "focus": "Increasing AOV & RICE Prioritization",
+        "file": "Zepto_AOV_Case.pdf"
+      },
+      {
+        "title": "VitaFit",
+        "focus": "Gamification PRD & Wireframes",
+        "file": "VitaFit_PRD_Case.pdf"
+      }
+    ]
+  },
+  "background": [
+    {
+      "period": "May 2023 – Present",
+      "active": true,
+      "org": "Gmmco Ltd. (CKA Birla Group)",
+      "role": "Senior Manager, Corporate Strategy",
+      "detail": "Bengaluru · Regional Caterpillar channel partner across 4 SBUs; reporting to Chief Strategy Officer while supporting the CEO."
+    },
+    {
+      "period": "2021 – 2023",
+      "active": false,
+      "org": "Indian Institute of Management Kozhikode (IIMK)",
+      "role": "MBA — Strategy & Finance",
+      "detail": "Includes a 2-month MBA Venture Capital Analyst Internship at Inflection Point Ventures (IPV), Apr – Jun 2022."
+    },
+    {
+      "period": "Jan 2018 – Jun 2020",
+      "active": false,
+      "org": "SB Energy Ltd.",
+      "role": "Operations Analyst",
+      "detail": "Mumbai-based Indian EPC firm; executed greenfield solar site launches and site operations analysis."
+    },
+    {
+      "period": "2013 – 2017",
+      "active": false,
+      "org": "National Institute of Technology Calicut (NITC)",
+      "role": "B.Tech — Engineering Physics",
+      "detail": "Quantitative engineering foundation."
+    },
+    {
+      "period": "Credential",
+      "active": false,
+      "org": "CFA Institute",
+      "role": "CFA Level 1 Cleared",
+      "detail": "Corporate finance, financial reporting, and valuation grounding."
+    }
+  ],
+  "approach": {
+    "heading": "How I Work",
+    "subtitle": "Three operating principles shared across corporate execution and independent builds.",
+    "pillars": [
+      {
+        "num": "01",
+        "icon": "chart",
+        "title": "Grounded Numeracy",
+        "desc": "Every recommendation ties back to verifiable data—whether consolidating an INR 8,000 Crore AOP across 4 SBUs or reconciling public filings into a margin bridge."
+      },
+      {
+        "num": "02",
+        "icon": "scale",
+        "title": "Tradeoffs Over Slides",
+        "desc": "Strategy only matters when it rules options out. Each independent memo documents the exact alternatives rejected, failure modes hit, and commercial guardrails behind them."
+      },
+      {
+        "num": "03",
+        "icon": "cpu",
+        "title": "Working Software",
+        "desc": "Instead of stopping at decks, I prototype and evaluate directly—shipping interactive checkouts, n8n pipelines, and production Cloud Run systems."
+      }
+    ]
+  },
+  "testimonials": [],
+  "closing_cta": {
+    "kicker": "Correspondence · Bengaluru, India",
+    "headline": "Open to sharp conversations on strategy, operations, and applied AI.",
+    "subtitle": "Whether comparing notes on operating models, product tradeoffs, or new builds, feel free to write directly.",
+    "primary_label": "Email anshuankit22@gmail.com",
+    "copy_label": "Copy Email"
+  }
+}
