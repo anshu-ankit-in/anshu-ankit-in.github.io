@@ -291,8 +291,14 @@ def render_analytics(analytics: dict[str, str]) -> str:
         )
     if gc_code:
         snippets.append(
+            "<script>window.goatcounter={path:function(p){"
+            "var v=new URLSearchParams(location.search).get('view');"
+            "return(p==='/'&&(v==='product'||v==='strategy'||v==='enterprise'))?'/?view='+v:p;"
+            "}};</script>"
+        )
+        snippets.append(
             f'<script data-goatcounter="https://{esc(gc_code)}.goatcounter.com/count" '
-            f'async src="//gc.zgo.at/count.js"></script>'
+            f'async src="https://gc.zgo.at/count.js"></script>'
         )
     return "\n  ".join(snippets)
 
