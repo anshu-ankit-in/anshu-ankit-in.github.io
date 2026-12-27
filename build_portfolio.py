@@ -593,18 +593,29 @@ def build_homepage(config: dict[str, Any], report: dict[str, list[str]]) -> str:
     if show_shelf:
         rows = []
         for item, exists in resolved_shelf:
-            link_html = (
-                f'<a class="utility-link" href="/docs/{esc(item["file"])}" target="_blank" rel="noopener noreferrer"><span>Open PDF</span>{icon_svg("external", 13)}</a>'
-                if exists
-                else '<span class="bg-period">Available on request</span>'
-            )
+            links: list[str] = []
+            if exists:
+                p_label = item.get("primary_label", "Open PDF")
+                links.append(
+                    f'<a class="utility-link" href="/docs/{esc(item["file"])}" target="_blank" rel="noopener noreferrer">'
+                    f'<span>{esc(p_label)}</span>{icon_svg("external", 13)}</a>'
+                )
+            sec_file = item.get("secondary_file", "")
+            if sec_file and doc_exists(sec_file):
+                report["found"].append(f"docs/{sec_file}")
+                s_label = item.get("secondary_label", "Full Document")
+                links.append(
+                    f'<a class="utility-link" href="/docs/{esc(sec_file)}" target="_blank" rel="noopener noreferrer">'
+                    f'<span>{esc(s_label)}</span>{icon_svg("external", 13)}</a>'
+                )
+            link_html = "".join(links) if links else '<span class="bg-period">Available on request</span>'
             rows.append(
                 f"""<li class="shelf-row">
           <div class="shelf-main">
             <span class="shelf-title">{esc(item["title"])}</span>
             <span class="shelf-focus">— {esc(item["focus"])}</span>
           </div>
-          <div>{link_html}</div>
+          <div class="card-action-secondary-group">{link_html}</div>
         </li>"""
             )
         shelf_section_html = f"""<div class="container">

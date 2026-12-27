@@ -70,8 +70,8 @@
     "testimonials_subtitle": "Direct notes from colleagues and collaborators across strategy, operations, and product work.",
     "read_memo_label": "Read Decision Memo",
     "shelf_kicker": "Archive",
-    "shelf_heading": "Additional Case Notes",
-    "shelf_subtitle": "Compact independent tear-downs kept subordinate to primary projects.",
+    "shelf_heading": "Selected Product & Growth Briefs",
+    "shelf_subtitle": "Standalone product specifications and public-data growth strategies kept subordinate to primary builds.",
     "background_heading": "Career & Education",
     "brief_link_label": "1-Page Brief",
     "print_button_label": "Print / Save as 1-Page PDF",
@@ -111,25 +111,49 @@
       "icon": "chart",
       "metric": "INR 8,000 Cr",
       "label": "Bottom-up AOP across 4 SBUs",
-      "count": { "from": 0, "to": 8000, "prefix": "INR ", "suffix": " Cr", "comma": true }
+      "count": {
+        "from": 0,
+        "to": 8000,
+        "prefix": "INR ",
+        "suffix": " Cr",
+        "comma": true
+      }
     },
     {
       "icon": "cpu",
       "metric": "350+ Sales Engineers",
       "label": "Project Polestar AI rollout",
-      "count": { "from": 50, "to": 350, "prefix": "", "suffix": "+ Sales Engineers", "comma": false }
+      "count": {
+        "from": 50,
+        "to": 350,
+        "prefix": "",
+        "suffix": "+ Sales Engineers",
+        "comma": false
+      }
     },
     {
       "icon": "workflow",
       "metric": "25 → 12 Days",
       "label": "Onboarding cut (errors 12% → 2%)",
-      "count": { "from": 25, "to": 12, "prefix": "25 → ", "suffix": " Days", "comma": false }
+      "count": {
+        "from": 25,
+        "to": 12,
+        "prefix": "25 → ",
+        "suffix": " Days",
+        "comma": false
+      }
     },
     {
       "icon": "users",
       "metric": "8-Person Unit",
       "label": "Built DISR team + AI calling agent",
-      "count": { "from": 1, "to": 8, "prefix": "", "suffix": "-Person Unit", "comma": false }
+      "count": {
+        "from": 1,
+        "to": 8,
+        "prefix": "",
+        "suffix": "-Person Unit",
+        "comma": false
+      }
     }
   ],
   "core_stack": [
@@ -321,7 +345,12 @@
           "50-user PoC → Full production",
           "Multi-SBU deployment"
         ],
-        "lens_order": { "all": 1, "product": 1, "strategy": 3, "enterprise": 1 }
+        "lens_order": {
+          "all": 1,
+          "product": 1,
+          "strategy": 3,
+          "enterprise": 1
+        }
       },
       {
         "id": "frictionless",
@@ -334,7 +363,12 @@
           "9 operational streams",
           "157 steps · 57 automated"
         ],
-        "lens_order": { "all": 2, "product": 4, "strategy": 1, "enterprise": 2 }
+        "lens_order": {
+          "all": 2,
+          "product": 4,
+          "strategy": 1,
+          "enterprise": 2
+        }
       },
       {
         "id": "disr",
@@ -347,7 +381,12 @@
           "4 SBUs coverage",
           "AI calling agent deployed"
         ],
-        "lens_order": { "all": 3, "product": 3, "strategy": 2, "enterprise": 3 }
+        "lens_order": {
+          "all": 3,
+          "product": 3,
+          "strategy": 2,
+          "enterprise": 3
+        }
       },
       {
         "id": "cat-central",
@@ -360,7 +399,12 @@
           "Pre-launch validation",
           "3 key customer accounts"
         ],
-        "lens_order": { "all": 4, "product": 2, "strategy": 4, "enterprise": 4 }
+        "lens_order": {
+          "all": 4,
+          "product": 2,
+          "strategy": 4,
+          "enterprise": 4
+        }
       }
     ]
   },
@@ -369,19 +413,18 @@
     "force_show": false,
     "items": [
       {
-        "title": "Tracxn",
-        "focus": "GTM & Sales Funnel Diagnostics",
-        "file": "Tracxn_GTM_Case.pdf"
+        "title": "PulseReel",
+        "focus": "Rapid Mobilisation Response — Trust & Safety V1 Proposal & PRD",
+        "primary_label": "Proposal (6p)",
+        "file": "PulseReel_RMR_Proposal.pdf",
+        "secondary_label": "Full PRD (26p)",
+        "secondary_file": "PulseReel_RMR_PRD.pdf"
       },
       {
-        "title": "Zepto",
-        "focus": "Increasing AOV & RICE Prioritization",
-        "file": "Zepto_AOV_Case.pdf"
-      },
-      {
-        "title": "VitaFit",
-        "focus": "Gamification PRD & Wireframes",
-        "file": "VitaFit_PRD_Case.pdf"
+        "title": "Airbnb India",
+        "focus": "Product-Led Growth Strategy — Group Pay, Experiences & Host Activation",
+        "primary_label": "Strategy Doc (20p)",
+        "file": "Airbnb_India_PLG_Strategy.pdf"
       }
     ]
   },
